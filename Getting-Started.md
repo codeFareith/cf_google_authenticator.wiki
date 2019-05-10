@@ -1,4 +1,3 @@
-# Getting Started
 Follow these instructions to enable Google 2FA in your TYPO3 CMS installation.
 
 ## Installation
